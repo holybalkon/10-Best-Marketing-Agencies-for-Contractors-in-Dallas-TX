@@ -1,0 +1,5 @@
+# robots.txt for DallasContractorMarketing.com
+User-agent: *
+Allow: /
+
+Sitemap: https://dallascontractormarketing.com/sitemap.xml
